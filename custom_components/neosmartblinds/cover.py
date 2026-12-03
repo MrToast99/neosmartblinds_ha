@@ -105,9 +105,8 @@ class NeoSmartCloudCover(NeoSmartEntity, CoverEntity):
             name=blind_data["name"], # The simple name used for the entity
             manufacturer="Neo Smart Blinds",
             model=f"Blind (Motor: {self._motor_code.upper()})",
+            via_device_id=parent_device_id,
         )
-        if parent_device_id:
-            self._attr_device_info["via_device_id"] = parent_device_id
 
         self._extra_attributes = {
             "room_name": blind_data.get("room_name", "Unknown"),

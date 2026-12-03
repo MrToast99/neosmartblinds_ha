@@ -3,6 +3,11 @@
 All notable changes to this project are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions match the release tags.
 
+## [1.2.3] - 2026-12-02
+
+### Fixed
+- A warning in the log about `via_device_id` being set on the device info after it was created. A blind's parent device is now passed when the device info is built.
+
 ## [1.2.2] - 2026-11-24
 
 Failed commands report an error, a changed login can be fixed in place, and a round of groundwork from the Home Assistant quality scale.
@@ -149,6 +154,7 @@ Versions before 1.2.0 are summarised from their GitHub release titles and notes,
 so those entries are less detailed than the current ones.
 -->
 
+[1.2.3]: https://github.com/MrToast99/NeoSmartBlinds_HA/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/MrToast99/NeoSmartBlinds_HA/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/MrToast99/NeoSmartBlinds_HA/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/MrToast99/NeoSmartBlinds_HA/compare/v1.1.3...v1.2.0
