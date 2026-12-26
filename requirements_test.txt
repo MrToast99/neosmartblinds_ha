@@ -1,4 +1,8 @@
 # Test dependencies. Run `pytest` on Linux, macOS or WSL: Home Assistant's test plugin
-# doesn't start on native Windows. The plugin pulls in Home Assistant itself, so pin it to the release
-# you want to test against, for example: pytest-homeassistant-custom-component==0.13.x
-pytest-homeassistant-custom-component
+# doesn't start on native Windows. The plugin pulls in Home Assistant itself, so its version
+# decides which release is tested (0.13.375 is Home Assistant 2026.10.4).
+pytest-homeassistant-custom-component==0.13.375
+# Home Assistant's Bluetooth integration pins this, but pip only sees an open-ended
+# requirement and installs the newest, which the plugin above can't patch. When you move the
+# plugin, take the version from that release's homeassistant/components/bluetooth/manifest.json.
+habluetooth==7.1.2
